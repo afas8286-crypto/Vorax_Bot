@@ -1,6 +1,0 @@
-[
-  "tests/test_giva.py::test_adapter_normalize",
-  "tests/test_giva.py::test_router",
-  "tests/test_giva.py::test_tone_mapping",
-  "tests/test_giva.py::test_welcome_contains_name_and_brand"
-]
